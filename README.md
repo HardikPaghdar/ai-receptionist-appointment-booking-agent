@@ -4,6 +4,12 @@ A service business needs to show available slots, confirm one booking per slot a
 
 [![CI](https://github.com/HardikPaghdar/ai-receptionist-appointment-booking-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/HardikPaghdar/ai-receptionist-appointment-booking-agent/actions)
 
+## Visual overview
+
+![AI Receptionist workflow illustration](docs/screenshots/workflow-preview.svg)
+
+*Illustrative preview of supported workflow outcomes, not a captured browser screenshot.*
+
 ## Run locally
 
 ```bash
@@ -19,6 +25,8 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 Open http://127.0.0.1:8000 for the dashboard and /docs for interactive API documentation. Environment variables must be exported before starting; .env.example is a reference only.
 
 ## Architecture
+
+![${title} architecture](docs/architecture.svg)
 
 Browser → FastAPI → booking rules → SQLite unique slot constraint
 
